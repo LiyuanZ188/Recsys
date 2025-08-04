@@ -1,0 +1,16 @@
+# Python==3.11.9
+#The interpretater of PyCharm shows it is Python 3.12 while the package is Python==3.11.9 when I search.
+matplotlib==3.9.2
+scikit-learn==1.5.1
+scikit-surprise==1.1.4
+sentence-transformers==3.4.1
+torch==2.0.1+cpu
+torch_geometric==2.4.0
+tqdm==4.66.5
+
+# Standard libraries included in Python==3.11.9
+# argparse
+# importlib
+# math
+# re
+# sys
